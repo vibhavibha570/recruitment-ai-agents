@@ -1,0 +1,14 @@
+{
+  "name": "Multi Recruit: Professional Talent Solutions",
+  "description": "Multi Recruit is a leading recruitment consultancy providing permanent staffing, contract staffing, and RPO services with a professional, data-driven approach.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI-powered screening",
+    "Talent analytics",
+    "Interview scheduling",
+    "Resume parsing"
+  ]
+}
